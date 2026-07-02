@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>劳动教育论文投稿工作台</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="mark">劳</div>
+      <div>
+        <h1>论文工作台</h1>
+        <p>河北工程技术学院 · 劳动教育</p>
+      </div>
+    </div>
+    <nav class="nav" aria-label="工作台导航">
+      <button class="nav-item active" data-view="dashboard">总览</button>
+      <button class="nav-item" data-view="topics">选题库</button>
+      <button class="nav-item" data-view="policy">政策地图</button>
+      <button class="nav-item" data-view="journals">投稿路径</button>
+      <button class="nav-item" data-view="research">研究设计</button>
+      <button class="nav-item" data-view="article">文章生成</button>
+      <button class="nav-item" data-view="checklist">投稿核验</button>
+      <button class="nav-item" data-view="cnki">知网检索</button>
+    </nav>
+    <div class="side-note">
+      <strong>安全提醒</strong>
+      <span>账号密码不写入页面、不保存到文件。知网登录请在官网手动输入。</span>
+    </div>
+  </aside>
+
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">2026 投稿与选题推进</p>
+        <h2 id="viewTitle">总览</h2>
+      </div>
+      <div class="top-actions">
+        <button id="exportBtn" class="ghost">导出笔记</button>
+        <button id="resetBtn" class="danger">清空本地记录</button>
+      </div>
+    </header>
+
+    <section class="view active" id="dashboard">
+      <div class="metrics">
+        <article><span>首选方向</span><strong>劳动教育 + 就业能力</strong><small>最贴合十五五就业优先</small></article>
+        <article><span>稳妥渠道</span><strong>本科学报 / 理论版</strong><small>更适合当前职称科研积累</small></article>
+        <article><span>材料重点</span><strong>问卷 + 访谈 + 案例</strong><small>避免写成工作总结</small></article>
+        <article><span>投稿底线</span><strong>官方核验</strong><small>不走中介、微信、保发</small></article>
+      </div>
+      <div class="two-col">
+        <section class="panel">
+          <div class="panel-head">
+            <h3>近期路线</h3>
+            <span>建议按顺序推进</span>
+          </div>
+          <ol class="timeline">
+            <li><strong>第 1 篇：</strong>普通本科高校学报或普通 CN，写课堂案例研究。</li>
+            <li><strong>第 2 篇：</strong>河北日报/中国教育报理论版，写政策短文。</li>
+            <li><strong>第 3 篇：</strong>积累数据后冲中文核心、T3 或高质量教改期刊。</li>
+          </ol>
+        </section>
+        <section class="panel">
+          <div class="panel-head">
+            <h3>本周待办</h3>
+            <span>保存在本机浏览器</span>
+          </div>
+          <div id="todoList" class="todo-list"></div>
+          <div class="todo-add">
+            <input id="todoInput" placeholder="添加一项，例如：收集30份学生反思" />
+            <button id="addTodo">添加</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="view" id="topics">
+      <div class="toolbar">
+        <input id="topicSearch" placeholder="搜索选题、方法、期刊类型" />
+        <select id="difficultyFilter">
+          <option value="">全部难度</option>
+          <option value="低">低</option>
+          <option value="中">中</option>
+          <option value="高">高</option>
+        </select>
+      </div>
+      <div id="topicGrid" class="topic-grid"></div>
+    </section>
+
+    <section class="view" id="policy">
+      <div id="policyList" class="list"></div>
+    </section>
+
+    <section class="view" id="journals">
+      <div class="journal-layout">
+        <div id="journalList" class="list"></div>
+        <aside class="panel sticky">
+          <h3>学校奖励对齐</h3>
+          <ul class="compact">
+            <li>河北日报理论版：0.8 万</li>
+            <li>中国教育报/科技日报理论版：1.5 万</li>
+            <li>普通本科高校学报正刊：0.3 万</li>
+            <li>其他 CN/ISSN 正刊：0.03 万</li>
+            <li>中文核心：1.5 万</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" id="research">
+      <div class="research-grid">
+        <article class="panel">
+          <h3>可直接写进论文的方法段</h3>
+          <p>本文采用案例研究法与行动研究法相结合的方式，以河北工程技术学院劳动教育课程实践为研究对象，对课程实施过程、学生参与表现、实践成果与教学反馈进行系统分析。在资料收集方面，主要使用课程文本、学生反思、访谈记录和过程性评价材料；在资料分析方面，围绕劳动认知、劳动技能、职业态度、社会责任和实践反思等维度进行归纳。</p>
+        </article>
+        <article class="panel">
+          <h3>问卷维度</h3>
+          <div class="chips">
+            <span>劳动价值认同</span><span>职业责任意识</span><span>实践参与度</span><span>问题解决能力</span><span>团队协作</span><span>就业观念变化</span><span>课程满意度</span>
+          </div>
+        </article>
+        <article class="panel">
+          <h3>访谈提纲</h3>
+          <ol class="plain">
+            <li>你对劳动教育课程的印象是什么？</li>
+            <li>哪个实践环节最有收获？</li>
+            <li>课程是否影响你的职业规划或就业观？</li>
+            <li>你认为课程存在什么问题？</li>
+            <li>你希望增加哪些实践内容？</li>
+          </ol>
+        </article>
+        <article class="panel">
+          <h3>学生反思题</h3>
+          <ol class="plain">
+            <li>本次劳动实践中我完成了什么任务？</li>
+            <li>我遇到的困难是什么？</li>
+            <li>我如何解决问题？</li>
+            <li>我对劳动价值或职业选择有什么新认识？</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="view" id="article">
+      <div class="two-col">
+        <section class="panel">
+          <h3>理论版文章生成器</h3>
+          <label>文章方向</label>
+          <select id="articleType">
+            <option value="employment">劳动教育涵养大学生正确就业观</option>
+            <option value="digital">数字化赋能高校劳动教育评价</option>
+            <option value="social">高校劳动教育与社会课堂融合</option>
+          </select>
+          <label>目标渠道</label>
+          <select id="articleTarget">
+            <option>中国教育报理论周刊/教育科学方向</option>
+            <option>河北日报“知与行”理论版</option>
+            <option>普通CN期刊观点短文改写</option>
+          </select>
+          <label>作者信息</label>
+          <input id="authorLine" value="作者：待补充；单位：河北工程技术学院" />
+          <div class="button-row">
+            <button id="generateArticle">生成文章</button>
+            <button id="downloadDoc" class="ghost">下载 Word 可打开文件</button>
+            <button id="downloadTxt" class="ghost">下载 TXT</button>
+          </div>
+          <textarea id="articleOutput" class="article-box"></textarea>
+        </section>
+        <section class="panel">
+          <h3>本次建议直接走通</h3>
+          <ul class="compact">
+            <li>首选：D 类《中国教育报》理论周刊/教育科学方向。</li>
+            <li>题目：以劳动教育涵养大学生正确就业观。</li>
+            <li>字数：约 1800-3000 字，适合理论版短文。</li>
+            <li>投稿方式：使用官方公开投稿邮箱，邮件主题写清“投稿-作者-题名”。</li>
+            <li>底线：不承诺下周发表，只争取下周完成投稿和编辑跟进。</li>
+          </ul>
+          <div class="link-row">
+            <a class="primary-link" href="./以劳动教育涵养大学生正确就业观_理论版投稿稿.docx" download>下载已生成 DOCX</a>
+            <a class="primary-link" href="./以劳动教育涵养大学生正确就业观_理论版投稿稿.md" download>下载 Markdown</a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="view" id="checklist">
+      <div id="checklistItems" class="checklist"></div>
+    </section>
+
+    <section class="view" id="cnki">
+      <div class="two-col">
+        <section class="panel">
+          <h3>知网检索词生成器</h3>
+          <label>主题方向</label>
+          <select id="cnkiTheme">
+            <option>劳动教育 就业观 应用型本科</option>
+            <option>劳动教育 乡村振兴 高校</option>
+            <option>劳动教育 数字化 过程性评价</option>
+            <option>民办高校 劳动教育 课程建设</option>
+            <option>劳动精神 职业能力 大学生</option>
+          </select>
+          <label>时间范围</label>
+          <select id="cnkiYear">
+            <option>2021-2026</option>
+            <option>2023-2026</option>
+            <option>2024-2026</option>
+          </select>
+          <button id="makeQuery">生成检索式</button>
+          <textarea id="queryOutput" readonly></textarea>
+          <div class="link-row">
+            <a class="primary-link" href="https://www.cnki.net/" target="_blank" rel="noreferrer">打开知网首页</a>
+            <a class="primary-link" href="https://navi.cnki.net/knavi/" target="_blank" rel="noreferrer">打开期刊导航</a>
+          </div>
+        </section>
+        <section class="panel">
+          <h3>检索后怎么筛</h3>
+          <ul class="compact">
+            <li>优先看近五年文献，保留 12-20 篇。</li>
+            <li>先找 3-5 篇中文核心或高质量论文做理论支撑。</li>
+            <li>再找应用型本科、民办高校、就业育人、课程建设文献。</li>
+            <li>下载题录时补齐作者、题名、刊名、年卷期、页码。</li>
+            <li>投稿前把目标期刊在期刊导航和国家新闻出版署双重核验。</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
