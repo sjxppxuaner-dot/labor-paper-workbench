@@ -40,6 +40,138 @@ const checks = [
   ["见刊后", "保存封面、目录、正文、版权页、检索页", "用于学校科研奖励申报"]
 ];
 
+const submissionFlows = {
+  jyb: {
+    title: "中国教育报理论周刊/教育科学",
+    level: "D类理论传播",
+    fit: "适合 1800-3000 字政策短文，题目聚焦劳动教育、就业观、教育强国、河北实践。",
+    links: [
+      ["官方投稿信箱页", "https://www.jyb.cn/rmtxwwyyq/jyxx1306/202211/t20221127_2110974917.html"]
+    ],
+    requirements: [
+      "优先改成报纸理论版文章，不写摘要、关键词和参考文献列表。",
+      "标题控制在 18 字左右，开头直接亮观点。",
+      "正文建议 4-5 个小标题，每节 400-600 字。",
+      "案例只点到为止，突出观点、政策回应和教育实践启示。",
+      "邮件正文写清作者姓名、单位、职称/职务、电话、邮箱、文章题名。"
+    ],
+    steps: [
+      "把文章定稿为 1800-3000 字，删除明显期刊化结构。",
+      "检查是否有生成式套话，增加 1-2 个河北工程技术学院劳动教育实践场景。",
+      "按官方投稿信箱页选择栏目：理论周刊或理论周刊·教育科学。",
+      "邮件主题写：投稿-河北工程技术学院-作者姓名-文章题名。",
+      "附件上传 Word 文档，正文粘贴标题、作者信息、摘要式导语和联系方式。",
+      "投稿后 7-10 天未回复，可准备河北日报或普通CN期刊改写版本。"
+    ],
+    mail: "邮件主题：投稿-河北工程技术学院-作者姓名-以劳动教育涵养大学生正确就业观\n\n编辑老师您好：\n现投稿理论文章《以劳动教育涵养大学生正确就业观》，作者单位为河北工程技术学院。文章围绕劳动教育、就业观培育与应用型本科人才培养展开，烦请审阅。\n\n作者：待补充\n单位：河北工程技术学院\n职称/职务：待补充\n联系电话：待补充\n邮箱：待补充\n附件：Word稿件"
+  },
+  hbrb: {
+    title: "河北日报知与行理论版",
+    level: "D类地方党报理论版",
+    fit: "适合突出河北政策、河北实践、地方高校服务区域发展，学校奖励口径较友好。",
+    links: [
+      ["河北日报数字报", "https://hbrb.hebnews.cn/"],
+      ["河北新闻网", "https://www.hebnews.cn/"]
+    ],
+    requirements: [
+      "目前未核验到稳定官方投稿邮箱，投稿前要向河北日报理论评论部或学校宣传/科研部门确认。",
+      "文章必须有河北元素：河北省就业、乡村振兴、教育数字化、地方产业或高校实践。",
+      "字数建议 1800-2500 字，观点短、实、准。",
+      "不要同时投中国教育报和河北日报，避免一稿多投。"
+    ],
+    steps: [
+      "把题目改得更有河北辨识度，如《以劳动教育服务河北应用型人才培养》。",
+      "在正文加入河北省政策背景和学校劳动教育实践场景。",
+      "通过河北日报数字报查看“知与行”近期主题，确认选题是否同频。",
+      "向学校科研处/宣传部或河北日报官方渠道核验投稿邮箱。",
+      "确认邮箱后发送 Word 稿，邮件主题写：知与行投稿-作者-题名。",
+      "7天后未回复，再改投中国教育报或普通CN。"
+    ],
+    mail: "邮件主题：知与行投稿-作者姓名-以劳动教育服务河北应用型人才培养\n\n编辑老师您好：\n现投稿理论文章一篇，拟投《河北日报》知与行理论版。文章围绕河北应用型本科高校劳动教育、就业育人与地方发展展开，烦请审阅。\n\n作者：待补充\n单位：河北工程技术学院\n联系电话：待补充\n说明：投稿邮箱请先通过官方渠道核验后再发送。"
+  },
+  jiuy: {
+    title: "中国大学生就业",
+    level: "C类就业育人学术期刊",
+    fit: "高度匹配“劳动教育+就业观/就业能力/就业思政”，但要求期刊论文体例。",
+    links: [
+      ["期刊介绍", "https://jiuy.cbpt.cnki.net/portal/journal/portal/client/news/JIUY_db922688-adf9-430b-94cd-def1f4845b4d"],
+      ["投稿指南", "https://jiuy.cbpt.cnki.net/portal/journal/portal/client/news/JIUY_0a96be87-490b-49ff-90aa-bee7b5d1b2cc"],
+      ["投稿入口", "https://publish.cnki.net/jiuy"]
+    ],
+    requirements: [
+      "投稿指南写明登录 https://publish.cnki.net/jiuy 投稿。",
+      "审稿流程为初审、外审、终审；三个月未通知可自行处理。",
+      "同一作者同时仅限投稿1篇，不能一稿两投。",
+      "摘抄引用率应低于10%。",
+      "不收取任何形式版面费。",
+      "论文字数以 8000 字以上为宜。",
+      "结构：题目、署名、摘要、关键词、作者简介、基金项目、正文、参考文献、英文题目摘要关键词。"
+    ],
+    steps: [
+      "把当前理论版短文扩写成 8000 字以上期刊论文。",
+      "补摘要 180-250 字、关键词 3-5 个、英文题名/摘要/关键词。",
+      "补真实材料：问卷、访谈、学生反思、课程任务单或案例记录。",
+      "参考文献至少5篇，建议 15-20 篇，按 GB/T 7714-2015。",
+      "登录投稿入口，注册/完善作者信息。",
+      "上传 Word 正文、作者信息、基金项目信息，保存投稿编号。",
+      "投稿后每周登录系统查看状态，不接受任何非官方缴费或保发联系。"
+    ],
+    mail: "该刊以系统投稿为主，不建议直接邮箱投稿。\n投稿入口：https://publish.cnki.net/jiuy\n题名建议：就业育人视域下应用型本科劳动教育促进大学生职业能力提升研究"
+  },
+  yygj: {
+    title: "应用型高等教育研究",
+    level: "B/C类应用型本科方向",
+    fit: "适合应用型本科、产教融合、课程建设、劳动教育与人才培养改革。",
+    links: [
+      ["期刊主页", "https://yygj.cbpt.cnki.net/"],
+      ["期刊信息", "https://yygj.cbpt.cnki.net/portal/journal/portal/client/news/yygj_42ecaebc-74b6-47ec-87a3-9fb7b67e9805"],
+      ["期刊基本信息参考", "https://newcnki.net/info/5934.html"]
+    ],
+    requirements: [
+      "优先写应用型本科场景，不要只写泛劳动教育理论。",
+      "建议 6000-8000 字以上，按学术论文体例准备。",
+      "要有课程建设、应用型人才培养、产教融合或地方服务的实证/案例材料。",
+      "投稿入口和编辑部联系方式以期刊主页为准，第三方页面只作辅助参考。",
+      "投稿前需在国家新闻出版署和学校科研处核验是否认可。"
+    ],
+    steps: [
+      "把题目改为：应用型本科劳动教育课程建设的现实困境与优化路径。",
+      "补充学校课程方案、课堂任务、学生反思或访谈材料。",
+      "正文按问题提出、文献综述、研究设计、实践案例、问题分析、优化路径写。",
+      "准备摘要、关键词、参考文献、作者简介、基金项目。",
+      "从期刊主页进入投稿/联系入口，不使用第三方中介网站。",
+      "投稿后保存投稿截图、系统编号和往来邮件。"
+    ],
+    mail: "若系统要求邮件联系，邮件主题可写：投稿-作者姓名-应用型本科劳动教育课程建设的现实困境与优化路径\n\n编辑老师您好：\n现投稿教育教学研究论文一篇，文章聚焦应用型本科劳动教育课程建设，结合河北工程技术学院课程实践材料展开。烦请审阅。\n\n作者、单位、电话、邮箱：待补充"
+  },
+  general: {
+    title: "普通CN教育教学类期刊",
+    level: "C类实用发表",
+    fit: "适合教改、课程建设、案例研究，作为第一篇期刊论文更现实。",
+    links: [
+      ["国家新闻出版署期刊查询", "https://www.nppa.gov.cn/bsfw/cyjghcpcx/qkan/index.html"],
+      ["中国知网期刊导航", "https://navi.cnki.net/knavi/"],
+      ["万方期刊", "https://c.wanfangdata.com.cn/perio"]
+    ],
+    requirements: [
+      "必须有 CN/ISSN，且为正刊，不能是增刊、论文集、套刊。",
+      "先核验主管/主办单位、收录平台、投稿系统、版权页邮箱。",
+      "不要相信保发、加急、几天录用、微信直收。",
+      "文章建议 4500-6500 字，摘要 200 字左右，关键词 3-5 个，参考文献 10-15 篇。",
+      "最适合写教学改革论文或案例研究论文。"
+    ],
+    steps: [
+      "确定期刊名称后，先在国家新闻出版署查 CN 号。",
+      "再在 CNKI/万方/维普核对收录、最近刊期和栏目。",
+      "从主办单位官网、期刊版权页或采编系统进入投稿。",
+      "按期刊模板调整格式，上传 Word 稿。",
+      "收到录用通知后核对邮箱、刊期、栏目、收款单位。",
+      "见刊后保存封面、目录、正文、版权页、检索页，用于学校奖励申报。"
+    ],
+    mail: "邮件主题：投稿-作者姓名-题名\n\n编辑老师您好：\n现投稿教育教学改革论文一篇，文章题名为《待补充》。文章未一稿多投，未公开发表。烦请审阅。\n\n作者：待补充\n单位：河北工程技术学院\n电话：待补充\n邮箱：待补充\n附件：Word稿件"
+  }
+};
+
 const articleTemplates = {
   employment: {
     title: "以劳动教育涵养大学生正确就业观",
@@ -139,6 +271,53 @@ function renderChecks() {
   `).join("");
 }
 
+function renderFlow() {
+  const key = document.querySelector("#flowTarget").value;
+  const flow = submissionFlows[key];
+  const linkHtml = flow.links.map(([label, href]) => `<a href="${href}" target="_blank" rel="noreferrer">${label}</a>`).join("");
+  const text = [
+    `【${flow.title}】`,
+    `类型：${flow.level}`,
+    `适配：${flow.fit}`,
+    "",
+    "投稿入口/核验链接：",
+    ...flow.links.map(([label, href]) => `- ${label}：${href}`),
+    "",
+    "投稿要求：",
+    ...flow.requirements.map(item => `- ${item}`),
+    "",
+    "流程步骤：",
+    ...flow.steps.map((item, index) => `${index + 1}. ${item}`),
+    "",
+    "邮件/系统填写模板：",
+    flow.mail
+  ].join("\n");
+  document.querySelector("#flowDetail").innerHTML = `
+    <div class="flow-title">
+      <div class="flow-meta"><span class="tag">${flow.level}</span><span class="tag">流程可复制</span></div>
+      <h3>${flow.title}</h3>
+      <p>${flow.fit}</p>
+    </div>
+    <div class="flow-section">
+      <h4>投稿入口与核验链接</h4>
+      <div class="flow-links">${linkHtml}</div>
+    </div>
+    <div class="flow-section">
+      <h4>投稿要求</h4>
+      <ul class="compact">${flow.requirements.map(item => `<li>${item}</li>`).join("")}</ul>
+    </div>
+    <div class="flow-section">
+      <h4>下一步怎么做</h4>
+      <ol class="flow-steps">${flow.steps.map(item => `<li>${item}</li>`).join("")}</ol>
+    </div>
+    <div class="flow-section">
+      <h4>邮件/系统填写模板</h4>
+      <textarea readonly>${flow.mail}</textarea>
+    </div>
+  `;
+  document.querySelector("#flowText").value = text;
+}
+
 function renderTodos() {
   const todos = store.get("paperWorkbenchTodos", [
     { text: "确定第一篇论文题目", done: false },
@@ -206,6 +385,18 @@ document.querySelector("#makeQuery").addEventListener("click", () => {
   document.querySelector("#queryOutput").value = `主题 = (${words.map(w => `"${w}"`).join(" AND ")})\n时间 = ${years}\n文献类型 = 期刊\n排序 = 发表时间 / 被引频次\n建议再加：应用型本科 OR 民办高校 OR 河北 OR 就业育人`;
 });
 
+document.querySelector("#flowTarget").addEventListener("change", renderFlow);
+document.querySelector("#copyFlow").addEventListener("click", async () => {
+  const text = document.querySelector("#flowText").value;
+  try {
+    await navigator.clipboard.writeText(text);
+    document.querySelector("#copyFlow").textContent = "已复制";
+    setTimeout(() => document.querySelector("#copyFlow").textContent = "复制流程", 1200);
+  } catch {
+    document.querySelector("#flowText").select();
+  }
+});
+
 function currentArticleText() {
   const selected = articleTemplates[document.querySelector("#articleType").value];
   const target = document.querySelector("#articleTarget").value;
@@ -271,4 +462,5 @@ renderPolicy();
 renderJournals();
 renderChecks();
 renderTodos();
+renderFlow();
 document.querySelector("#articleOutput").value = currentArticleText();

@@ -22,6 +22,7 @@
       <button class="nav-item" data-view="journals">投稿路径</button>
       <button class="nav-item" data-view="research">研究设计</button>
       <button class="nav-item" data-view="article">文章生成</button>
+      <button class="nav-item" data-view="submitflow">投稿流程</button>
       <button class="nav-item" data-view="checklist">投稿核验</button>
       <button class="nav-item" data-view="cnki">知网检索</button>
     </nav>
@@ -182,6 +183,35 @@
             <a class="primary-link" href="./以劳动教育涵养大学生正确就业观_理论版投稿稿.md" download>下载 Markdown</a>
           </div>
         </section>
+      </div>
+    </section>
+
+    <section class="view" id="submitflow">
+      <div class="toolbar flow-toolbar">
+        <select id="flowTarget">
+          <option value="jyb">D类：中国教育报理论周刊/教育科学</option>
+          <option value="hbrb">D类：河北日报知与行理论版</option>
+          <option value="jiuy">C类：中国大学生就业</option>
+          <option value="yygj">B/C类：应用型高等教育研究</option>
+          <option value="general">普通CN教育教学类期刊</option>
+        </select>
+        <button id="copyFlow">复制流程</button>
+      </div>
+      <div class="flow-grid">
+        <section class="panel">
+          <div id="flowDetail"></div>
+        </section>
+        <aside class="panel">
+          <h3>投稿前统一检查</h3>
+          <ul class="compact">
+            <li>确认文章没有一稿多投，未在公众号、网站、会议论文集公开发表。</li>
+            <li>报纸理论版：压缩到 1800-3000 字，观点鲜明，少脚注和表格。</li>
+            <li>期刊论文：补摘要、关键词、文献综述、研究方法、参考文献。</li>
+            <li>所有期刊先查国家新闻出版署、CNKI/万方/维普和学校科研处认可口径。</li>
+            <li>不走个人微信、QQ、中介邮箱；不相信保发、加急见刊、内部渠道。</li>
+          </ul>
+          <textarea id="flowText" readonly></textarea>
+        </aside>
       </div>
     </section>
 
